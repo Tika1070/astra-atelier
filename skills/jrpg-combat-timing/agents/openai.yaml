@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rythme de combat"
+  short_description: "Relier les décisions aux impacts et aux dégâts visibles"
+  default_prompt: "Utilise $jrpg-combat-timing pour vérifier le rythme des impacts et le moment où je retrouve les commandes."

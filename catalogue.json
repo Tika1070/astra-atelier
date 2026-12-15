@@ -1,0 +1,102 @@
+{
+  "title": "Playtest Crew",
+  "subtitle": "Décris ce qui te gêne en jeu. Choisis un regard, copie sa consigne et confronte son diagnostic à ta partie.",
+  "cards": [
+    {
+      "id": "astra",
+      "name": "Astra",
+      "category": "Direction",
+      "role": "Direction du playtest",
+      "icon": "star",
+      "color": "#ffcf91",
+      "description": "Un joueur dit « ça sonne faux ». Astra choisit la première hypothèse à tester et le geste qui pourrait lui donner tort.",
+      "tags": ["Tri des retours", "Priorités", "Contre-épreuve"],
+      "prompts": [
+        {
+          "label": "Premier diagnostic",
+          "text": "Prends la direction du playtest. Pars de mon retour et des preuves jointes. Isole la première décision où le joueur ne comprend plus ce qui vient de se passer. Choisis le test le plus court pour départager deux explications. Donne-moi un seul constat prioritaire, la preuve disponible et le geste à rejouer. Si une preuve manque, précise laquelle. Garde mon projet intact."
+        },
+        {
+          "label": "Double frappe",
+          "text": "Un joueur dit « j’appuie une fois et ça frappe deux fois ». Croise les règles de l’action et le nombre de commandes acceptées. Vérifie les ressources débitées, les cibles, puis la chronologie des nombres. Propose un seul essai capable de départager une double validation, un coup renforcé prévu et un défaut d’affichage. Sépare ce qui est prouvé de ce qui reste possible."
+        },
+        {
+          "label": "Arbitrage",
+          "text": "Compare les constats fournis pour la même version du jeu. Repère les preuves issues de la même source, les désaccords et les cas jamais rejoués. Recommande la correction la plus petite qui résout le premier problème reproductible. Termine par un critère de réussite visible et un cas à préserver."
+        }
+      ]
+    },
+    {
+      "id": "tempo",
+      "name": "Tempo",
+      "category": "Spécialistes",
+      "role": "Rythme des combats",
+      "icon": "pulse",
+      "color": "#ff9e85",
+      "description": "Tempo remet les commandes, les impacts et les chiffres sur la même horloge pour retrouver le moment où l’action devient confuse.",
+      "tags": ["Impacts", "HUD", "RPG"],
+      "prompts": [
+        {
+          "label": "Deux coups",
+          "text": "Utilise $jrpg-combat-timing. Sur la séquence fournie, compte les commandes, les vagues et les cibles séparément. Rapproche chaque nombre du contact correspondant. Situe le premier décalage que tu peux défendre et propose un changement de présentation qui préserve les règles."
+        },
+        {
+          "label": "Répétition",
+          "text": "Compare le premier et le dixième tour dans la même rencontre. Distingue le temps de réflexion, l’attente imposée et la mise en scène. Que raccourcir sans effacer la réaction de la cible ni la décision suivante ? Signale toute mesure manquante."
+        },
+        {
+          "label": "Lisibilité",
+          "text": "Sur le plus petit écran visé, vérifie que l’acteur, sa cible, sa garde et le prochain choix restent visibles ensemble. Rejoue sans son et avec mouvement réduit si possible. Donne le premier recouvrement et un seul ajustement à essayer."
+        }
+      ]
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "category": "Spécialistes",
+      "role": "Commandes tactiles",
+      "icon": "touch",
+      "color": "#8fdcca",
+      "description": "Pulse suit chaque doigt jusqu’à la commande du jeu. Sa spécialité, les gestes qui survivent à une pause ou activent l’écran suivant.",
+      "tags": ["Mobile", "Multi-touch", "Interruption"],
+      "prompts": [
+        {
+          "label": "Geste unique",
+          "text": "Utilise $game-touch-qa. Un toucher ouvre et referme le menu. Reconstitue le geste depuis les événements disponibles. Distingue les événements du navigateur et les validations du jeu. Donne les éléments qui manquent pour attribuer la deuxième action."
+        },
+        {
+          "label": "Deux doigts",
+          "text": "Maintiens le déplacement avec un doigt et ouvre la pause avec un autre. Relâche le premier doigt dans le menu puis reprends. Compare avec une marche relâchée avant la pause. Si tu ne peux pas jouer, écris le protocole et les commandes attendues."
+        },
+        {
+          "label": "Reprise",
+          "text": "Teste une interruption pendant un appui. Vérifie le premier geste accepté au retour. Recommence après une rotation puis après une perte de visibilité, séparément. Indique si tu disposes d’un vrai téléphone ou d’une émulation."
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "name": "Écho",
+      "category": "Spécialistes",
+      "role": "Continuité du récit",
+      "icon": "book",
+      "color": "#bca8fa",
+      "description": "Écho retrouve le premier écran où un secret peut filtrer, même quand le joueur n’a pas encore rencontré la personne qui doit le révéler.",
+      "tags": ["Dialogue", "Journal", "Sauvegarde"],
+      "prompts": [
+        {
+          "label": "Révélation",
+          "text": "Utilise $narrative-continuity-audit. Distingue le premier indice de la révélation prévue. Retrouve le premier accès possible au secret dans les dialogues, les titres de quêtes et les écrans facultatifs. Propose le trajet le plus court pour le vérifier."
+        },
+        {
+          "label": "Savoir du personnage",
+          "text": "Pour cette réplique, sépare ce que le joueur sait déjà, ce qu’il a pu manquer et ce que le personnage a appris personnellement. Inverse l’ordre de deux rencontres si le parcours le permet. Signale les lectures compatibles avec une omission volontaire."
+        },
+        {
+          "label": "Sauvegarde",
+          "text": "Compare les dialogues, titres et objectifs visibles avant la rencontre, après la première ligne, après la dernière et après rechargement. Identifie l’événement qui autorise la révélation. Signale si le trajet est seulement déduit des données."
+        }
+      ]
+    }
+  ]
+}

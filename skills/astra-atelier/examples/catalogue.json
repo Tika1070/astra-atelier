@@ -1,0 +1,31 @@
+{
+  "title": "Les Balises",
+  "subtitle": "Deux voix pour raconter une nuit au bord de l’eau.",
+  "cards": [
+    {
+      "id": "lou",
+      "name": "Lou",
+      "category": "Personnages",
+      "role": "Gardienne du phare",
+      "icon": "star",
+      "tags": ["Dialogue", "Vent"],
+      "description": "Lou sait reconnaître les bateaux au rythme de leur cloche.",
+      "prompts": [
+        {"label": "Le signal", "caption": "Scène du quai", "text": "Écris une réplique où Lou reconnaît le bateau avant de le voir. Quinze mots maximum."},
+        {"label": "L’hésitation", "text": "Fais entendre que Lou a reconnu le navire, mais qu’elle craint de l’annoncer. Trouve un geste avant sa réplique."}
+      ]
+    },
+    {
+      "id": "ilan",
+      "name": "Ilan",
+      "category": "Personnages",
+      "role": "Apprenti cartographe",
+      "icon": "book",
+      "color": "#87d6cd",
+      "description": "Ilan sait lire une carte. Il n’a encore jamais vu la mer.",
+      "prompts": [
+        {"label": "La découverte", "text": "Écris une réplique très courte où Ilan essaie de relier ce qu’il entend à un symbole de sa carte."}
+      ]
+    }
+  ]
+}

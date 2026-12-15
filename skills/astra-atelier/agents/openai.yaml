@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Atelier"
+  short_description: "Regrouper références et prompts dans une page hors ligne"
+  default_prompt: "Utilise $astra-atelier pour préparer une galerie locale de fiches et vérifier la copie de mes lots de prompts."

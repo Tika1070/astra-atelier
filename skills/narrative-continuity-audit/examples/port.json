@@ -1,0 +1,16 @@
+{
+  "journal": [
+    {
+      "titre": "Retrouver le Cœur d’ambre",
+      "titreVisibleDesLeDebut": true,
+      "contenuVerrouilleJusqua": "rencontre_au_port"
+    }
+  ],
+  "port": {
+    "rencontre": [
+      "Vous cherchez le nom du navire ?",
+      "Cœur d’ambre. C’est écrit sous la couche de peinture."
+    ],
+    "aLaFin": "rencontre_au_port"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "lang": "en",
+  "title": "Playtest Crew",
+  "subtitle": "Describe what feels off in your game. Pick a crew member, copy a prompt and put their theory to the test on your next run.",
+  "cards": [
+    {
+      "id": "astra",
+      "name": "Astra",
+      "category": "Lead",
+      "role": "Playtest lead",
+      "icon": "star",
+      "color": "#ffcf91",
+      "description": "A player says, “Something feels off.” Astra picks the first hunch to test and the one move that could prove it wrong.",
+      "tags": ["Player feedback", "Priorities", "Cross-checks"],
+      "prompts": [
+        {
+          "label": "First pass",
+          "text": "Lead the playtest. Use my report and the attached evidence to find the first time the player has to make a choice without understanding what just happened. Pick the quickest test that can tell two explanations apart. Give me your top finding, the evidence behind it and the move to replay. Flag any missing evidence. Leave my project untouched."
+        },
+        {
+          "label": "Double hit",
+          "text": "A player says, “I tap once and it hits twice.” Check the action rules against the number of commands the game accepted. Track resources spent, targets hit and the timing of each damage number. Design one test to distinguish between a duplicate command, a boosted attack working as intended and a display glitch. Separate confirmed findings from open questions."
+        },
+        {
+          "label": "Make the call",
+          "text": "Compare the reports for the same game build. Flag shared sources, conflicting findings and cases nobody has replayed. Recommend the smallest fix for the first issue you can reproduce. Finish with one visible sign of success and one case that should keep working."
+        }
+      ]
+    },
+    {
+      "id": "tempo",
+      "name": "Tempo",
+      "category": "Specialists",
+      "role": "Combat timing",
+      "icon": "pulse",
+      "color": "#ff9e85",
+      "description": "Tempo lines up commands, hits and damage numbers on a single timeline to pinpoint the moment the action gets hard to follow.",
+      "tags": ["Hits", "HUD", "RPG"],
+      "prompts": [
+        {
+          "label": "Two hits",
+          "text": "Use $jrpg-combat-timing. In the supplied sequence, count commands, waves and targets separately. Match each damage number to its hit. Identify the earliest timing mismatch the evidence supports and suggest one visual change that preserves the combat rules."
+        },
+        {
+          "label": "Ten turns in",
+          "text": "Compare the first and tenth turns of the same encounter. Break down time spent thinking, waiting for control and watching the action. What could we shorten while keeping the target’s reaction and the next choice clear? Flag any missing measurements."
+        },
+        {
+          "label": "At a glance",
+          "text": "On the smallest supported screen, check whether the acting character, the target, the guard indicator and the next choice are all visible at once. If possible, replay with sound off and with reduced motion. Report the first overlap and one adjustment to try."
+        }
+      ]
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "category": "Specialists",
+      "role": "Touch controls",
+      "icon": "touch",
+      "color": "#8fdcca",
+      "description": "Pulse tracks each finger all the way to the game command, catching gestures that linger through a pause or trigger something on the next screen.",
+      "tags": ["Mobile", "Multi-touch", "Interruptions"],
+      "prompts": [
+        {
+          "label": "One tap",
+          "text": "Use $game-touch-qa. One tap opens the menu and closes it again. Reconstruct the gesture from the available events. Track browser events and accepted game commands separately. What evidence do we still need to explain the second action?"
+        },
+        {
+          "label": "Two fingers",
+          "text": "Hold the movement control with one finger and tap pause with another. Lift the first finger while the menu is open, then resume. Compare this with letting go before pausing. If you can’t play, give the test steps and the commands you expect the game to accept."
+        },
+        {
+          "label": "Back in play",
+          "text": "Interrupt the game while holding a finger down. Check which gesture the game accepts first when you return. Repeat in two separate runs, once after rotating the device and once after hiding the game. Say whether you used a real phone or an emulator."
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "name": "Écho",
+      "category": "Specialists",
+      "role": "Story continuity",
+      "icon": "book",
+      "color": "#bca8fa",
+      "description": "Écho hunts down the first screen that could give away a secret, even before the player meets the character who’s meant to spill it.",
+      "tags": ["Dialogue", "Journal", "Save games"],
+      "prompts": [
+        {
+          "label": "The reveal",
+          "text": "Use $narrative-continuity-audit. Distinguish the first hint from the intended reveal. Check dialogue, quest titles and optional screens for the earliest point where the player could learn the secret. Give the shortest route to verify it."
+        },
+        {
+          "label": "Who knows what?",
+          "text": "For this line, separate what the player already knows, what they might have missed and what the speaker has learned firsthand. Swap the order of two encounters if the game allows it. Flag any readings where the speaker might be holding something back on purpose."
+        },
+        {
+          "label": "Save and reload",
+          "text": "Compare the dialogue, titles and objectives visible before the encounter, after the first line, after the last line and after reloading. Identify the event that unlocks the reveal. Say if you inferred the route from game data alone."
+        }
+      ]
+    }
+  ]
+}

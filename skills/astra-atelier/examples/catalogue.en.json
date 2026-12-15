@@ -1,0 +1,32 @@
+{
+  "lang": "en",
+  "title": "The Beacons",
+  "subtitle": "Two voices, one night on the shore.",
+  "cards": [
+    {
+      "id": "lou",
+      "name": "Lou",
+      "category": "Characters",
+      "role": "Lighthouse keeper",
+      "icon": "star",
+      "tags": ["Dialogue", "Wind"],
+      "description": "Lou knows every ship by the rhythm of its bell.",
+      "prompts": [
+        {"label": "The signal", "caption": "On the pier", "text": "Give Lou a line that shows she recognizes the ship before she sees it. Use fifteen words or fewer."},
+        {"label": "Hesitation", "text": "Lou knows which ship it is and dreads saying its name. Give her a gesture before she speaks."}
+      ]
+    },
+    {
+      "id": "ilan",
+      "name": "Ilan",
+      "category": "Characters",
+      "role": "Apprentice cartographer",
+      "icon": "book",
+      "color": "#87d6cd",
+      "description": "Ilan can read a map. He’s never seen the sea.",
+      "prompts": [
+        {"label": "First sight", "text": "Give Ilan one short line as he tries to match a sound to a symbol on his map."}
+      ]
+    }
+  ]
+}

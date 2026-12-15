@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continuité narrative"
+  short_description: "Repérer les indices manqués et les révélations précoces"
+  default_prompt: "Utilise $narrative-continuity-audit pour retrouver le premier écran où le joueur peut comprendre le secret."

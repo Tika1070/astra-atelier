@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jeu tactile"
+  short_description: "Diagnostiquer les appuis perdus ou validés deux fois"
+  default_prompt: "Utilise $game-touch-qa pour vérifier pourquoi le personnage repart après une pause sur mobile."

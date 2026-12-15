@@ -1,0 +1,9 @@
+{
+  "margeMs": 20,
+  "commandeMs": 0,
+  "repriseMs": 630,
+  "impacts": [
+    {"vague": "A", "cible": "crabe", "contactMs": 180, "nombreMs": 190, "reactionMs": 200},
+    {"vague": "B", "cible": "crabe", "contactMs": 420, "nombreMs": 190, "reactionMs": 430}
+  ]
+}
